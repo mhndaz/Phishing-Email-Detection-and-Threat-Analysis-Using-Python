@@ -11,13 +11,13 @@ A Python-based cybersecurity web application for detecting, analyzing, and inves
 
 ##  Project Overview
 
-PhishGuard is a Flask-based email threat analysis platform designed to identify suspicious email characteristics and potential phishing attempts.
+MHNDaz-Phish is a Flask-based email threat analysis platform designed to identify suspicious email characteristics and potential phishing attempts.
 
 The application allows users to upload `.eml` email files and automatically analyze their contents, including email headers, sender information, IP addresses, URLs, attachments, and email authentication results.
 
 It combines local email analysis with optional external threat intelligence services to generate a risk score and security verdict.
 
-PhishGuard is designed as a local cybersecurity laboratory application for educational purposes, security research, and phishing investigation demonstrations.
+MHNDaz-Phish is designed as a local cybersecurity laboratory application for educational purposes, security research, and phishing investigation demonstrations.
 
 ##  Project Objectives
 
@@ -29,7 +29,7 @@ PhishGuard is designed as a local cybersecurity laboratory application for educa
 - Calculate an email risk score based on suspicious indicators.
 - Maintain a history of previous email analyses.
 - Generate downloadable JSON investigation reports.
-- Integrate free and optional threat intelligence services.
+- Integrate free and optional threat intelligence services like VirusTotal.
 
 ##  Key Features
 
