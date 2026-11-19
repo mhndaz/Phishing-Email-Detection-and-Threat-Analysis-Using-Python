@@ -9,9 +9,6 @@ A Python-based cybersecurity web application for detecting, analyzing, and inves
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Flask](https://img.shields.io/badge/Framework-Flask-black.svg)
 ![Security](https://img.shields.io/badge/Domain-Cybersecurity-red.svg)
-![Database](https://img.shields.io/badge/Database-SQLite-blue.svg)
-![Testing](https://img.shields.io/badge/Testing-Pytest-green.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ---
 
