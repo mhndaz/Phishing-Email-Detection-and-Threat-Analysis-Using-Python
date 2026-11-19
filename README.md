@@ -1,6 +1,3 @@
-# Phishing-Email-Detection-and-Threat-Analysis-Using-Python
-
-
 
 #  PhishGuard – Email Threat Analysis Platform
 
