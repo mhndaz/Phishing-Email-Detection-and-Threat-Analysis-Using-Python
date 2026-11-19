@@ -2,7 +2,7 @@
 
 
 
-# 🛡️ PhishGuard – Email Threat Analysis Platform
+#  PhishGuard – Email Threat Analysis Platform
 
 A Python-based cybersecurity web application for detecting, analyzing, and investigating phishing emails using email forensics, threat intelligence, and risk-based analysis.
 
@@ -12,7 +12,7 @@ A Python-based cybersecurity web application for detecting, analyzing, and inves
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 PhishGuard is a Flask-based email threat analysis platform designed to identify suspicious email characteristics and potential phishing attempts.
 
@@ -22,7 +22,7 @@ It combines local email analysis with optional external threat intelligence serv
 
 PhishGuard is designed as a local cybersecurity laboratory application for educational purposes, security research, and phishing investigation demonstrations.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Detect potentially malicious and phishing emails.
 - Extract and analyze email headers and metadata.
@@ -34,7 +34,7 @@ PhishGuard is designed as a local cybersecurity laboratory application for educa
 - Generate downloadable JSON investigation reports.
 - Integrate free and optional threat intelligence services.
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. Email Parsing and Header Analysis
 
@@ -123,7 +123,7 @@ The application generates a verdict based on the calculated score.
 - Review previous risk scores and verdicts.
 - Download individual investigation reports in JSON format.
 
-## 🖥️ Application Preview
+##  Application Preview
 
 The application provides a web-based dashboard with email upload functionality, investigation history, and detailed analysis results.
 
@@ -143,7 +143,7 @@ The application provides a web-based dashboard with email upload functionality, 
 - External threat intelligence.
 - Risk score and final verdict.
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 ```text
 PhishGuard/
