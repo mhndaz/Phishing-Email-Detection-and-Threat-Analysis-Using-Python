@@ -79,10 +79,7 @@ Attachments are never executed by the application.
 | VirusTotal | IP, domain, URL, and file-hash reputation | Optional API |
 | DNS | A, MX, TXT, and NS records | Automatic |
 | WHOIS | Domain registration information | Automatic |
-| MXToolbox | DNS and blacklist investigation | Manual |
-| URLScan.io | URL investigation | Manual |
-| ANY.RUN | Malware sandbox investigation | Manual |
-| Hybrid Analysis | Malware analysis | Manual |
+
 
 External lookups can be enabled or disabled through environment configuration.
 
