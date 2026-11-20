@@ -81,7 +81,6 @@ Attachments are never executed by the application.
 | WHOIS | Domain registration information | Automatic |
 
 
-External lookups can be enabled or disabled through environment configuration.
 
 ### 6. Risk Scoring and Threat Classification
 
@@ -156,9 +155,11 @@ PhishGuard/
 │
 ├── static/
 │   └── style.css
-│
+│    
 ├── samples/
-│   └── test_email.eml
+│   ├── low_risk.eml
+│   ├── medium_risk.eml
+│   └── high_risk.eml
 │
 ├── reports/
 │
