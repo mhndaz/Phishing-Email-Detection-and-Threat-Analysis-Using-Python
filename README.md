@@ -76,7 +76,7 @@ Attachments are never executed by the application.
 
 | Service | Purpose | Integration |
 |---|---|---|
-| VirusTotal | IP, domain, URL, and file-hash reputation | Optional API |
+| VirusTotal | IP, domain, URL, and file-hash reputation | API |
 | DNS | A, MX, TXT, and NS records | Automatic |
 | WHOIS | Domain registration information | Automatic |
 
@@ -139,12 +139,11 @@ The application provides a web-based dashboard with email upload functionality, 
 ##  Project Architecture
 
 ```text
-PhishGuard/
+MHNDaz-Guard/
 │
 ├── app.py
 ├── analyzer.py
 ├── integrations.py
-├── requirements.txt
 ├── .env
 ├── .gitignore
 │
@@ -165,3 +164,6 @@ PhishGuard/
 │
 └── tests/
     └── test_analyzer.py
+
+
+## Now I'm going to create 3 samples Email to demonstrate 3 cases   
