@@ -1,5 +1,5 @@
 
-#  PhishGuard – Email Threat Analysis Platform
+#  Email Threat Analysis Platform
 
 A Python-based cybersecurity web application for detecting, analyzing, and investigating phishing emails using email forensics, threat intelligence, and risk-based analysis.
 
