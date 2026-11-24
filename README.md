@@ -169,10 +169,10 @@ MHNDaz-Guard/
 
 ## Now I'm going to create 3 samples Email to demonstrate 3 cases   
 
-# Case 01
+### Case 01
 
 
-# Case 02
+## Case 02
 
 
-# Case 03
+## Case 03
