@@ -237,6 +237,9 @@ MHNDaz-Guard/
 | Case 02 | Suspicious | 45/100 | Suspicious |
 | Case 03 | Phishing | 75/100 | High Risk |
 
+---
+
+
 ## Important Notes
 
 The application calculates risk scores based on its implemented detection rules. These samples represent the three intended scenarios, but the exact scores depend on the implementation and enabled integrations.
