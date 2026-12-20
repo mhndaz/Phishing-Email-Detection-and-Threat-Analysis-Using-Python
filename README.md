@@ -169,8 +169,6 @@ MHNDaz-Guard/
 
 ## Now I'm going to create 3 samples Email to demonstrate 3 cases   
 
-### Case 01
-
 ## Case 01 – Legitimate Email
 
 **Risk Score:** `0/100 – No Strong Indicators`
@@ -179,8 +177,25 @@ MHNDaz-Guard/
 
 <img width="797" height="1016" alt="dgr" src="assets/images/Low_Risk.png" />
 
+## Case 02 – Suspicious Email
 
-### Case 02
+**Risk Score:** `45/100 – Suspicious`
+
+**Scenario:** An email claiming to be from an account support team, asking the recipient to review an account notification.
+
+<img width="797" height="1016" alt="dgr" src="assets/images/MEDIUM_Risk.png" />
+
+
+### Expected Analysis Results
+
+- HTTP URL instead of HTTPS.
+- Generic account-related wording.
+- Sender domain is not independently verified as a trusted organization.
+- No attachment.
+
+**Verdict:** Suspicious.
+
+---
 
 
 ### Case 03
