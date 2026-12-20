@@ -186,7 +186,7 @@ MHNDaz-Guard/
 <img width="797" height="1016" alt="dgr" src="assets/images/MEDIUM_Risk.png" />
 
 
-### Expected Analysis Results
+### Analysis Results
 
 - HTTP URL instead of HTTPS.
 - Generic account-related wording.
@@ -197,5 +197,51 @@ MHNDaz-Guard/
 
 ---
 
+## Case 03 – High-Risk Phishing Email
 
-### Case 03
+**Risk Score:** `75/100 – High Risk`
+
+**Scenario:** An email pretending to be an urgent security notification, containing suspicious links and an attachment.
+
+
+
+<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk1.png" />
+
+---
+
+<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk2.png" />
+
+---
+
+<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk2.png" />
+
+
+### Analysis Results
+
+- Urgent and threatening language.
+- IP address used directly in URL.
+- HTTP instead of HTTPS.
+- Failed authentication indicators.
+- Suspicious `.exe` attachment.
+- Multiple phishing indicators.
+
+**Verdict:** High Risk.
+
+---
+
+## Final Presentation Summary
+
+| Case | Email Type | Risk Score | Verdict |
+|---|---|---|---|
+| Case 01 | Legitimate | 0/100 | No Strong Indicators |
+| Case 02 | Suspicious | 45/100 | Suspicious |
+| Case 03 | Phishing | 75/100 | High Risk |
+
+## Important Notes
+
+The application calculates risk scores based on its implemented detection rules. These samples represent the three intended scenarios, but the exact scores depend on the implementation and enabled integrations.
+
+
+
+
+
