@@ -205,15 +205,15 @@ MHNDaz-Guard/
 
 
 
-<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk1.png" />
+<img width="500" height="800" alt="dgr" src="assets/images/critical_risk1.png" />
 
 ---
 
-<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk2.png" />
+<img width="500" height="800" alt="dgr" src="assets/images/critical_risk2.png" />
 
 ---
 
-<img width="797" height="1016" alt="dgr" src="assets/images/critical_risk2.png" />
+<img width="500" height="800" alt="dgr" src="assets/images/critical_risk2.png" />
 
 
 ### Analysis Results
