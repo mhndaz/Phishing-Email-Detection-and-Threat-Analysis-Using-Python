@@ -175,7 +175,7 @@ MHNDaz-Guard/
 
 **Scenario:** A normal business email with no suspicious indicators.
 
-<img width="797" height="1016" alt="dgr" src="assets/images/Low_Risk.png" />
+<img width="550" height="850" alt="dgr" src="assets/images/Low_Risk.png" />
 
 ## Case 02 – Suspicious Email
 
@@ -183,7 +183,7 @@ MHNDaz-Guard/
 
 **Scenario:** An email claiming to be from an account support team, asking the recipient to review an account notification.
 
-<img width="797" height="1016" alt="dgr" src="assets/images/MEDIUM_Risk.png" />
+<img width="550" height="850" alt="dgr" src="assets/images/MEDIUM_Risk.png" />
 
 
 ### Analysis Results
@@ -205,15 +205,15 @@ MHNDaz-Guard/
 
 
 
-<img width="500" height="800" alt="dgr" src="assets/images/critical_risk1.png" />
+<img width="550" height="850" alt="dgr" src="assets/images/critical_risk1.png" />
 
 ---
 
-<img width="500" height="800" alt="dgr" src="assets/images/critical_risk2.png" />
+<img width="550" height="850" alt="dgr" src="assets/images/critical_risk2.png" />
 
 ---
 
-<img width="500" height="800" alt="dgr" src="assets/images/critical_risk2.png" />
+<img width="550" height="850" alt="dgr" src="assets/images/critical_risk2.png" />
 
 
 ### Analysis Results
