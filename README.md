@@ -177,7 +177,7 @@ MHNDaz-Guard/
 
 **Scenario:** A normal business email with no suspicious indicators.
 
-<img width="797" height="1016" alt="dgr" src="assets/images/low_Risk.png" />
+<img width="797" height="1016" alt="dgr" src="assets/images/Low_Risk.png" />
 
 
 ### Case 02
