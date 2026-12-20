@@ -242,12 +242,6 @@ MHNDaz-Guard/
 
 ## Important Notes
 
-- HTTP URL instead of HTTPS.
-- Generic account-related wording.
-- Sender domain is not independently verified as a trusted organization.
-- No attachment.
-
-
 - The application calculates risk scores based on its implemented detection rules. These samples represent the three intended scenarios, but the exact scores depend on the implementation and enabled integrations.
 - Risk scores are generated using the application's implemented detection rules.
 - Results may vary depending on enabled integrations and available threat intelligence data.
