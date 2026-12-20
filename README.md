@@ -242,7 +242,12 @@ MHNDaz-Guard/
 
 ## Important Notes
 
-The application calculates risk scores based on its implemented detection rules. These samples represent the three intended scenarios, but the exact scores depend on the implementation and enabled integrations.
+-The application calculates risk scores based on its implemented detection rules. These samples represent the three intended scenarios, but the exact scores depend on the implementation and enabled integrations.
+-Risk scores are generated using the application's implemented detection rules.
+-Results may vary depending on enabled integrations and available threat intelligence data.
+-Email authentication results read from headers are not equivalent to independent cryptographic verification.
+
+
 
 
 
