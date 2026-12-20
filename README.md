@@ -171,8 +171,16 @@ MHNDaz-Guard/
 
 ### Case 01
 
+## Case 01 – Legitimate Email
 
-## Case 02
+**Risk Score:** `0/100 – No Strong Indicators`
+
+**Scenario:** A normal business email with no suspicious indicators.
+
+<img width="797" height="1016" alt="dgr" src="assets/images/low_Risk.png" />
 
 
-## Case 03
+### Case 02
+
+
+### Case 03
